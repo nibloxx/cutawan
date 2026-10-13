@@ -347,6 +347,8 @@ def write_mfcc_fixture() -> None:
     """Deterministic PCM -> MFCC fixture to validate the TS implementation."""
     import python_speech_features
 
+import utils.transport
+import utils.session
     os.makedirs(FIXTURES_DIR, exist_ok=True)
     rng = np.random.default_rng(42)
     n = 16000  # one second at 16 kHz
